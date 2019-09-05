@@ -6,38 +6,22 @@ For more information about Iceberg, check its wiki [in here](https://github.com/
 
 A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v=90T0OSb_Fuo).
 
-## Step 0: Setting up the development environment
-
-### Download and launch latest 8.0 pharo:
-
-The recommended way to download Pharo is to use the Pharo launcher, which you can get from Pharo download's page.
-Otherwise, if you have a nice command line environment (wget, readline, bash), download latest development pharo using zeroconf.
-
-> _Pro tip_: If you're on windows and you want a nice command line environment, install [msys](http://mingw.org/wiki/msys)
-
-```bash
-wget -O- get.pharo.org/64/80+vm | bash
-./pharo-ui Pharo.image
-```
-
-If you don't have a command line environment, you can download both image and vm manually from the following links for windows for example:
-
- - Image: http://files.pharo.org/get-files/80/pharo.zip
- - VM: http://files.pharo.org/get-files/80/pharo-win-stable.zip
-
-Or you can browse the [file server](http://files.pharo.org/) and find the files suiting your environment.
+## Initial Preparation: Setting up the development environment
+### Download and launch latest 8.0 pharo
+The recommended way to download Pharo is to use the Pharo launcher, which you can get from http://pharo.org/web/download<p>
+See [Install Pharo](Pharo-Installation.md)
 
 ### Fork the Pharo repository
-
-All changes you'll do will be versionned in your own fork of the [pharo repository](https://github.com/pharo-project/pharo). Then, from your fork you'll be able to issue pull requests to pharo, where they will be reviewed, and luckily, integrated.
+All changes you'll do will be versioned in your own fork of the [pharo repository](https://github.com/pharo-project/pharo). Then, from your fork you'll be able to issue pull requests to pharo, where they will be reviewed, and luckily, integrated.
 
 Go to [pharo github's repository](https://github.com/pharo-project/pharo) and click on the fork button on the top right. Yes, this means that you'll need a github account to contribute to pharo, yes.
+</details>
 
-### Setup Iceberg
+### Initialize Iceberg - Github settings
 
-To be able to contribute to Pharo, you need a pharo git repository.
+To be able to access github from Iceberg you need to adjust some settings in your image
 
-##### Pre-requisite: Setting credentials
+#### Pre-requisite: Setting credentials
 
 You will need to set a valid set of credentials in your system to be able to work with Pharo. In case you use SSH (the default way), you will need to make sure those keys are available. In case they are not (and you will notice as soon as you try to clone a project or commit a change into one), you can add them following this steps: 
 
@@ -65,6 +49,7 @@ IceCredentialsProvider sshCredentials
 ```
 
 > _Pro Tip:_: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
+</details>
 
 ## Step 1. Setting up your repository
 
