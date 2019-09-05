@@ -9,7 +9,7 @@ A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Record
 ## Initial Preparation: Setting up the development environment
 ### Download and launch latest 8.0 pharo
 The recommended way to download Pharo is to use the Pharo launcher, which you can get from http://pharo.org/web/download<p>
-See [Install Pharo](Pharo-Installation.md)
+See [Install Pharo](Pharo-Installation)
 
 ### Fork the Pharo repository
 All changes you'll do will be versioned in your own fork of the [pharo repository](https://github.com/pharo-project/pharo). Then, from your fork you'll be able to issue pull requests to pharo, where they will be reviewed, and luckily, integrated.
