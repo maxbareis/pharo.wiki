@@ -1,9 +1,10 @@
 # Installing Pharo
 
 ## Summary
-There are three main ways to install Pharo. The recommended and most comfortable way is to use Pharo Launcher.<br>
-The second way, especially used in headless environments, is installing from command line.<br>
-Last but not least you can download pharo by accessing the direct download pages via http.
+There are three main ways to install Pharo.<br>
+* The recommended and most comfortable way is to use Pharo Launcher.<br>
+* The second way, especially used in headless environments, is installing from command line.<br>
+* Last but not least you can download pharo by accessing the direct download pages via http.
 
 ## Pharo Launcher
 Download the Pharo Launcher from the pharo.org [download page](http://pharo.org/web/download). Depending on your OS carefully read the installation guide on the download page.
