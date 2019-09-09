@@ -1,7 +1,7 @@
 ## Summary
 This page will explain the settings you need to make in Pharo to let Iceberg communicate with your Github repositories.
 
-You already have an account in Github.
+You need an account in Github for this to work.
 
 ## Setting credentials
 
@@ -31,4 +31,12 @@ IceCredentialsProvider sshCredentials
 ```
 
 > _Pro Tip:_: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
+
+As soon as you have set your credentials in your system you need to tell Github that those credentials are allowed to access your repositories. You can find the ssh and GPG page in the settings section of your profile. See [Github Help](https://help.github.com/en/articles/connecting-to-github-with-ssh) for detailed instructions.
+
+## Test connection
+1. Create and open a new Image for example in PharoLauncher (see [Install Pharo](Pharo-Installation))
+2. Open Iceberg
+3. Click on Repair Repository<br>
+![](figures/Iceberg-Repair-Pharo-Repository.png)
 
