@@ -41,7 +41,15 @@ As soon as you have set your credentials in your system you need to tell Github 
 
 ![](figures/Iceberg-Repair-Pharo-Repository.png)
 
-![](figures/1.repository-missing.png)
+![](figures/Iceberg-Clone-Again.png)
+
+![](figures/Iceberg-Clone-From-Github.png)
+
+![](figures/Iceberg-Repair-Detached.png)
+
+![](figures/Iceberg-Repair-Detached-Discard.png)
+
+![](figures/Iceberg-Repair-Detached-Discard-Checkout.png)
 
 ### Repairing local repository missing
 
