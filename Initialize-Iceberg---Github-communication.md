@@ -56,6 +56,8 @@ Now a window with new options appear. Choose Discard image changes and load repo
 
 ![](figures/Iceberg-Repair-Detached-Discard.png)
 
+Finally you need to checkout and you will have an up to date local repository to start your work with.
+
 ![](figures/Iceberg-Repair-Detached-Discard-Checkout.png)
 
-You can find more details in the [Glossary](Iceberg-glossary)).
+You can find more details in the [Glossary](Iceberg-glossary).
