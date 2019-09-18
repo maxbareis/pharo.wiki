@@ -2,8 +2,6 @@ This tutorial shows how to contribute to Pharo using [Iceberg](https://github.co
 For more information about Iceberg, check its wiki [in here](https://github.com/pharo-vcs/iceberg/wiki).
 
 ## Video Tutorials
-> Note: This textual tutorial is also available as a video in [youtube](https://www.youtube.com/watchv=PK2yCu2rWCc).
-
 A Pharo TechTalk shows the whole process for two simple issues: [TechTalk Recording](https://www.youtube.com/watch?v=90T0OSb_Fuo).
 
 ## Initial Preparation: Setting up the development environment
@@ -20,36 +18,7 @@ Go to [pharo github's repository](https://github.com/pharo-project/pharo) and cl
 ### Initialize Iceberg - Github settings
 
 To be able to access github from Iceberg you need to adjust some settings in your image
-
-#### Pre-requisite: Setting credentials
-
-You will need to set a valid set of credentials in your system to be able to work with Pharo. In case you use SSH (the default way), you will need to make sure those keys are available. In case they are not (and you will notice as soon as you try to clone a project or commit a change into one), you can add them following this steps: 
-
-- in linux, execute in your shell: 
-```bash
-    ssh-add ~/.ssh/id_rsa
-```
-
-- in OSX, execute in your shell: 
-```bash
-    ssh-add -K ~/.ssh/id_rsa
-```
-
-Both for OSX and linux you can add such lines in your `.bash_profile` (or the one corresponding to your shell installation) so they are automatically executed on each new shell session.
-
-- in windows is more complicated, you may need to generate a pair of keys (that needs to be uploaded to your account on github). 
-	- You can follow instructions on how to generate your keys [here](http://guides.beanstalkapp.com/version-control/git-on-windows.html#installing-ssh-keys).
-	- Then you need to go to settings browser, search for "Use custom SSH keys" and complete your data there.
-	- Alternatively, you can execute in your image playground:
-```smalltalk
-IceCredentialsProvider useCustomSsh: true.
-IceCredentialsProvider sshCredentials
-	publicKey: 'path\to\ssh\id_rsa.pub';
-	privateKey: 'path\to\ssh\id_rsa'
-```
-
-> _Pro Tip:_: this can be used too in case you have a non default key file, you just need to replace "id_rsa" with your file name.
-</details>
+[See Iceberg Initialization](Initialize-Iceberg---Github-communication)
 
 ## Step 1. Setting up your repository
 
