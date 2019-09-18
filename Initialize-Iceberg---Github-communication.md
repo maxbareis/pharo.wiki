@@ -60,4 +60,4 @@ Finally you need to checkout and you will have an up to date local repository to
 
 ![](figures/Iceberg-Repair-Detached-Discard-Checkout.png)
 
-You can find more details in the [Glossary](Iceberg-glossary).
+You can find more details about Git-Terminology (Push/Pull/Fetch/Clone etc) in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
