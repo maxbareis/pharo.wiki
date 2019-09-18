@@ -18,7 +18,7 @@ Go to [pharo github's repository](https://github.com/pharo-project/pharo) and cl
 ### Initialize Iceberg - Github settings
 
 To be able to access github from Iceberg you need to adjust some settings in your image
-
+[See Iceberg Initialization](Initialize-Iceberg---Github-communication)
 
 ## Step 1. Setting up your repository
 
