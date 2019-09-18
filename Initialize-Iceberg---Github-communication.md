@@ -38,5 +38,38 @@ As soon as you have set your credentials in your system you need to tell Github 
 1. Create and open a new Image for example in PharoLauncher (see [Install Pharo](Pharo-Installation))
 2. Open Iceberg
 3. Click on Repair Repository<br>
+
 ![](figures/Iceberg-Repair-Pharo-Repository.png)
+
+![](figures/1.repository-missing.png)
+
+### Repairing local repository missing
+
+To solve this situation, you need to rebind your repository with a clone in disk.
+You will be proposed with the repair menu item/button.
+![](figures/2.repair.png)
+
+And clicking on it will show you the repair view, showing an explanation of the current situation and some proposed solutions:
+
+![](figures/3.repair-missing.png)
+
+You can then choose to search in your disk for an existing clone or to clone a new repository.
+
+![](figures/4.clone.png)
+
+Once the repository has a clone, it will check the repository status and most probably you'll find out that your repository is in **Fetch required** state.
+
+### Solving the Fetch Required
+
+**Fetch Required** means that your image was built from a commit that cannot be found in your repository.
+In other words, we need to update your repository, doing a fetch (more details of it in the [Glossary](Iceberg-glossary)).
+
+![](figures/5.fetch-required.png)
+
+If you click again on the repair action, you'll see that there are other repair actions available.
+Usually, if you already have all your remotes correctly configured, doing a fetch will put you in a **Detached Working Copy** state.
+
+![](figures/6.repair-fetch-required.png)
+
+> _Pro Tip:_: Usually instead of doing a simple fetch (second option) it is quite powerful to create a branch (first option), give it a name like sync, bottom... This branch is pointing to the point where your repository and image are in sync and this is super useful to be able to checkout it later when you want to do multiple PRs on different and unrelated issues. This way you can go back to a sync state in one click and be super productive. 
 
