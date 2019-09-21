@@ -20,15 +20,20 @@ Go to [pharo github's repository](https://github.com/pharo-project/pharo) and cl
 To be able to access github from Iceberg you need to adjust some settings in your image<p>
 [See Iceberg Initialization](Initialize-Iceberg---Github-communication)
 
-## Step 1. Setting up your repository
+### Setting up your repository
+#### Repair
+If you haven't done already during the initialization of Github you should now prepare your repository to be a starting point for your contributions. Make sure you use the forked project for checkout<br>
+[Repair repository](Iceberg-Repair-Repository)<p>
+#### Create Branch
+To speed up the initializaton process when fixing new issues you create a branch as starting point for every development. You can merge the pharo-project with your fork from time to time and then merge the master into your base branch to make sure that you have the actual sources. But you shouldn't mingle your local pull requests. That's why you create a base branch as basis for your issue-branches.<p>
+[Create Base Branch](Repository-Create-Base-Branch)
 
-A Pharo image comes with a pre-configured Pharo repository.
-This repository will most be in state "Local Repository Missing". This means that the image does not find a pharo clone in your disk. You can have more details of it in the [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary).
+## Issue fixing process
+Now everything is setup and we can start with the actual work. There are two entry points for contribute your work to pharo. As first option you may find a bug in Pharo while working your daily stuff. You will then check the [issue tracker](https://github.com/pharo-project/pharo/issues) if there is already an issue with the same bug. If not you will create one and go back to your pharo-issue-fixing-image to make the change. See [Create Issue](Create-Issue) for a description of this process.<p>
+As second option you may search the [issue tracker](https://github.com/pharo-project/pharo/issues) to fix an issue created by someone else, who maybe wasn't able to fix by oneself. 
+With both options you continue by fixing the issue and proposing a pull request in the pharo-project/pharo repository See [Fix Issue](Fix-Issue) and [Propose Pull Request](Propose-Pull-Request) for descriptions of the processes.
 
-## Step 2: Opening an issue
-
-The process of contributing to pharo starts by opening an issue. Please, address yourself to the [issue tracker](https://github.com/pharo-project/pharo/issues).
-
+# Archiv
 ![](figures/issue-tracker-home.png)
 
 Click on **New issue** and:
