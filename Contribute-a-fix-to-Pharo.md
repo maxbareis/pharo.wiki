@@ -33,58 +33,8 @@ Now everything is setup and we can start with the actual work. There are two ent
 As second option you may search the [issue tracker](https://github.com/pharo-project/pharo/issues) to fix an issue created by someone else, who maybe wasn't able to fix by oneself. 
 With both options you continue by fixing the issue and proposing a pull request in the pharo-project/pharo repository See [Fix Issue](Fix-Issue) and [Propose Pull Request](Propose-Pull-Request) for descriptions of the processes.
 
-# Archiv
-![](figures/issue-tracker-home.png)
-
-Click on **New issue** and:
- - Put a title to it
- - Write a description
- - And finally click on **Submit new isue**
- 
-## Step 3: Work on your image and push your change
-
-Once you have modifications in your image, it's time to push those changes to your fork and make a pull request. To do that, we enforce the following process:
-
- - you create a local branch for the issue
- - you issue a pull request of that issue to the main pharo development branch
-
-### Solving the Detached Working Copy
-
-**Detached Working Copy** means that the image commit does not correspond with the repository commit (more details of it in the [Glossary](Iceberg-glossary)). At this point, we need to synchronize both to be able to work.
-
-![](figures/7.detached-working-copy.png)
-
-Most of the times, the easier thing to do in this case is to just create a new branch.
-If you already know which issue you'll be working on, you can create a branch using the "New branch from issue" option.
-Otherwise, a nice alternative is to create a temporary branch like **temp/synch** that you can later on remove.
-
-![](figures/8.create-new-branch.png)
-
-## Step 4: Issue a pull request
-
-Once you have done and commited all your work, you need to push it and create a pull request. Right click on the repository and go to the **Github plugin**.
-
-![](figures/iceberg-github-plugin.png)
-
-Select the option **Create pull request** and select as target branch pharo's _development_ branch.
-
-![](figures/iceberg-pull-request.png)
-
-And issue the pull request!
-
-> _Pro Tip:_ If your PR fixes the issue, you can put a keyword "fixes #IssueNumber" in the description to automatically close the issue on merge.
-
-## Step 4: Follow your pull request
-
-If you go to github, you'll see your pull request open and that some checks are running.
-
-![](figures/pr-checks.png)
-
-You can click in details to go see the jenkins job validating the pull request.
-
-## Step 5: Once your pull request is integrated
-
-Some cleanups are required:
-
- - remove your branch from your fork
- - close the issue (this is done automatically if your PR contained "fixes #numberOfIssue")
+## Cleanup
+Once you made the pull request you need to wait until someone else approves the change and executes the pull. You should keep your issue branch as long as this has not happen, because there may be some adjustment requests by the approver and you need the branch to rework.<br>
+Now it is the moment of glory for the base branch. You just keep the issue branch as it is and check out the base branch to be able to create a new branch for a new issue. You may work on different issues at the same time without mingling them.
+After the pull request of one of your tasks has been approved you should remove the branch from your repository. You also may refresh the base branch with the actual sources. See [Refresh forked Repository](Refresh-forked-repository)
+You also need to check if the issue was automatically closed or if you need to manual close it.
