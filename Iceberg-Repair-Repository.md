@@ -16,6 +16,4 @@ After a while of calculating diffs the checkout screen appears. As you want a cl
 ![](figures/Iceberg-Repair-Detached-Discard.png)<p>
 Now the repository should be "up to date".<p>
 ![](figures/Iceberg-Repository-Uptodate.png)<p>
-<p>
-If you need more information about Iceberg states and messages go to
-[Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary)
+If you need more information about Iceberg states and messages go to [Glossary](https://github.com/pharo-vcs/iceberg/wiki/Iceberg-glossary)
